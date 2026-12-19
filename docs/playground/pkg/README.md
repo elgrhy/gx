@@ -527,7 +527,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
-MIT
+Apache-2.0 — Copyright 2025–2026 Ahmed Elgarhy and DEVJSX LIMITED.
 
 ---
 
