@@ -1,4 +1,5 @@
 {
+  "license": "Apache-2.0",
   "name": "gx-language",
   "displayName": "GX Language",
   "description": "Syntax highlighting, snippets, and code intelligence for the GX brain-first programming language",
