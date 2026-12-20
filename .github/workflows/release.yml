@@ -70,13 +70,15 @@ jobs:
         if: runner.os != 'Windows'
         run: |
           cd target/${{ matrix.target }}/release
-          tar czf ../../../${{ matrix.archive }} ${{ matrix.binary }}
+          cp ../../../LICENSE ../../../NOTICE .
+          tar czf ../../../${{ matrix.archive }} ${{ matrix.binary }} LICENSE NOTICE
 
       - name: Package (Windows)
         if: runner.os == 'Windows'
         run: |
           cd target/${{ matrix.target }}/release
-          7z a ../../../${{ matrix.archive }} ${{ matrix.binary }}
+          Copy-Item -Path ../../../LICENSE, ../../../NOTICE -Destination .
+          7z a ../../../${{ matrix.archive }} ${{ matrix.binary }} LICENSE NOTICE
 
       - name: Upload artifact
         uses: actions/upload-artifact@v4

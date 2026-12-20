@@ -35,6 +35,8 @@
     "postinstall": "node scripts/install.js"
   },
   "files": [
+    "LICENSE",
+    "NOTICE",
     "bin/",
     "scripts/",
     "README.md"
