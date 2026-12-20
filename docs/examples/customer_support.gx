@@ -21,7 +21,7 @@ faqs = {}
 LoadFAQs:
   faqs = set_key(faqs, "install", "Run: npm install -g gxlang  (requires Node.js 16+)")
   faqs = set_key(faqs, "docs", "Full docs at https://github.com/elgrhy/gx")
-  faqs = set_key(faqs, "license", "GX is open-source under the MIT license.")
+  faqs = set_key(faqs, "license", "GX is open-source under the Apache 2.0 license.")
   faqs = set_key(faqs, "version", "Latest: 0.1.3. Run: gx --version")
   faqs = set_key(faqs, "syntax", "GX supports brace syntax and indentation syntax.")
   faqs = set_key(faqs, "ai", "GX supports OpenAI, Anthropic, and Ollama out of the box.")

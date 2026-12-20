@@ -4,7 +4,7 @@
 
 [![npm version](https://img.shields.io/npm/v/gxlang)](https://www.npmjs.com/package/gxlang)
 [![Crates.io](https://img.shields.io/crates/v/gxlang)](https://crates.io/crates/gxlang)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://www.apache.org/licenses/LICENSE-2.0)
 [![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Linux%20%7C%20Windows-lightgrey)](https://github.com/elgrhy/gx)
 
 Every AI assistant today is a black box. GX makes it a glass box — every decision explicit, every AI call logged, every agent fully auditable. Built in Rust. No cloud lock-in.
@@ -189,4 +189,4 @@ GX is secure by default:
 
 ## License
 
-MIT — © 2026 Ahmed Elgarhy / DEVJSX LIMITED (London, UK)
+Apache-2.0 — © 2025–2026 Ahmed Elgarhy and DEVJSX LIMITED.

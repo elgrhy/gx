@@ -19,7 +19,7 @@
     "capability-sandbox"
   ],
   "author": "Ahmed Elgarhy <ahmed@devjsx.com>",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "homepage": "https://github.com/elgrhy/gx",
   "repository": {
     "type": "git",
@@ -35,6 +35,8 @@
     "postinstall": "node scripts/install.js"
   },
   "files": [
+    "LICENSE",
+    "NOTICE",
     "bin/",
     "scripts/",
     "README.md"

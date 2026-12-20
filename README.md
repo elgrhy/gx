@@ -20,7 +20,7 @@ runtime is reachable from both progressive (indentation) and classic
 [![Crates.io](https://img.shields.io/crates/v/gxlang)](https://crates.io/crates/gxlang)
 [![npm](https://img.shields.io/npm/v/gxlang)](https://www.npmjs.com/package/gxlang)
 [![CI](https://github.com/elgrhy/gx/actions/workflows/ci.yml/badge.svg)](https://github.com/elgrhy/gx/actions)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 
 ---
 
@@ -1412,4 +1412,6 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for details.
 
 ## License
 
-MIT — © 2026 Ahmed Elgarhy / DEVJSX LIMITED (London, UK). Company No: 16618207.
+Apache-2.0 — © 2025–2026 Ahmed Elgarhy and DEVJSX LIMITED.
+
+Apache-2.0 applies to the project from 19 December 2026 onward; previously granted licence rights are unaffected. See [LICENSE](LICENSE) and [NOTICE](NOTICE).

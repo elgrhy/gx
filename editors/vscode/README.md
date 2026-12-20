@@ -37,4 +37,4 @@ npm install -g gxlang
 
 ## License
 
-MIT — © 2025 DEVJSX LIMITED
+Apache-2.0 — © 2025–2026 Ahmed Elgarhy and DEVJSX LIMITED.
